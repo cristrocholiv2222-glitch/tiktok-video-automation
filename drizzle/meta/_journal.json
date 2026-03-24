@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1774303000766,
+      "tag": "0000_minor_bloodstorm",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1774303563864,
+      "tag": "0001_damp_namora",
+      "breakpoints": true
+    }
+  ]
+}

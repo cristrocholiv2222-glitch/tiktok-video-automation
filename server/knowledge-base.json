@@ -1,0 +1,432 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-03-24",
+  "modes": {
+    "influencer": {
+      "name": "Modo Influencer (Modelo + Produto)",
+      "description": "Script apresentado por uma influencer/modelo, com tom de amiga entusiasmada",
+      "targetAudience": "feminino",
+      "averageDuration": "20-24 segundos",
+      "structure": [
+        {
+          "section": "hook",
+          "duration": "3-8 segundos",
+          "description": "Abertura emocional impactante",
+          "types": [
+            {
+              "type": "emotion_quantity",
+              "template": "Gente, [emoção]! [quantidade/diferencial] pelo preço de [comparação].",
+              "examples": [
+                "Gente, não dá pra acreditar! Três tênis masculinos pelo preço de um só.",
+                "Eu tô chocada! Três cores diferentes num único kit masculino."
+              ]
+            },
+            {
+              "type": "emotion_quality",
+              "template": "Gente, [emoção], esse [produto] aqui no TikTok Shop [diferencial].",
+              "examples": [
+                "Gente, não dá pra acreditar, esse tênis esportivo aqui no TikTok Shop ultra leve, macio, flexível e antiderrapante.",
+                "Gente, isso aqui tá em super oferta, tipo liquidação pesada mesmo."
+              ]
+            },
+            {
+              "type": "visual_call",
+              "template": "Gente, olha [o quê]. [Diferencial].",
+              "examples": [
+                "Gente, olha o tamanho dessa toalha. Quando eu abri, não esperava tanta qualidade.",
+                "Gente, essas são as mochilas dos Doramas mais hypadas do momento."
+              ]
+            }
+          ]
+        },
+        {
+          "section": "validation",
+          "duration": "2-5 segundos",
+          "description": "Validação da promoção/oferta",
+          "templates": [
+            "Você entrou no vídeo certo hoje, porque essa promoção tá realmente fora do normal.",
+            "Quando chegou na loja, eu achei que ia acabar no primeiro dia, porque o preço tá incrível.",
+            "Se você tava procurando conforto com preço baixo, encontrou."
+          ]
+        },
+        {
+          "section": "benefits_main",
+          "duration": "4-8 segundos",
+          "description": "Benefícios principais do produto",
+          "categories": {
+            "footwear": [
+              "Superleves",
+              "Solado em EVA macio",
+              "Material respirável",
+              "Ajuste em cadarço",
+              "Cores versáteis",
+              "Uso múltiplo (academia + dia a dia)",
+              "Tecido respirável",
+              "Costura certinha",
+              "Ajuste firme no pé",
+              "Flexível e antiderrapante"
+            ],
+            "accessories": [
+              "Design lindo",
+              "Detalhes perfeitos",
+              "Acabamento premium",
+              "Costura reforçada",
+              "Tecido resistente",
+              "Capacidade grande",
+              "Bolsos funcionais"
+            ],
+            "home": [
+              "Tamanho grande",
+              "Qualidade premium",
+              "Macia",
+              "Seca bem",
+              "Não arranha",
+              "Acabamento de qualidade"
+            ],
+            "tools": [
+              "Força bruta",
+              "Especificações técnicas",
+              "Kit completo",
+              "Baterias incluídas",
+              "Capacidade de performance"
+            ]
+          }
+        },
+        {
+          "section": "benefits_secondary",
+          "duration": "2-4 segundos",
+          "description": "Benefícios secundários (logística, pagamento)",
+          "items": [
+            "Frete grátis",
+            "Parcelamento sem juros",
+            "Kit completo",
+            "Baterias incluídas",
+            "Entrega rápida",
+            "Sem dor de cabeça"
+          ]
+        },
+        {
+          "section": "urgency",
+          "duration": "2-4 segundos",
+          "description": "Criação de urgência",
+          "templates": [
+            "Se eu fosse você, já aproveitava agora, porque sai muito e o estoque some rápido.",
+            "Gente, essa é daquelas ofertas que acabam rápido, então aproveita agora mesmo.",
+            "Tá vendendo muito rápido, porque tá muito abaixo do valor.",
+            "Essa é daquelas ofertas que acabam rápido."
+          ]
+        },
+        {
+          "section": "cta",
+          "duration": "1-2 segundos",
+          "description": "Call-to-action final",
+          "templates": [
+            "Clica no carrinho laranja antes que acabe.",
+            "Clica no carrinho laranja agora e garante o seu.",
+            "Clica no carrinho laranja pra garantir seu kit.",
+            "Garanta no carrinho laranja."
+          ]
+        }
+      ],
+      "toneOfVoice": [
+        "Amiga entusiasmada",
+        "Autêntica",
+        "Casual",
+        "Empolgante",
+        "Urgente"
+      ],
+      "keyPhrases": [
+        "Gente",
+        "Não dá pra acreditar",
+        "Eu tô chocada",
+        "Sério",
+        "De verdade",
+        "Clica no carrinho laranja",
+        "Vai acabar rápido",
+        "Estoque some rápido"
+      ],
+      "successMetrics": {
+        "hookEmotional": true,
+        "benefitsCount": "3-4",
+        "multipleUses": true,
+        "urgencyMentioned": true,
+        "ctaClear": true,
+        "durationTarget": "20-24s",
+        "authenticTone": true
+      }
+    },
+    "product": {
+      "name": "Modo Produto (Sem Modelo)",
+      "description": "Script focado apenas no produto, com tom de especialista/analista",
+      "targetAudience": "geral",
+      "averageDuration": "15-23 segundos",
+      "structure": [
+        {
+          "section": "hook",
+          "duration": "2-6 segundos",
+          "description": "Abertura focada em preço vs valor ou provocação",
+          "types": [
+            {
+              "type": "price_logic",
+              "template": "[Negação], pela [justificativa], esse [produto] devia custar muito mais.",
+              "examples": [
+                "Isso aqui não tem lógica nenhuma, pela construção, pelo conforto e pelo visual, esse tênis devia custar muito mais.",
+                "Isso aqui tá num preço absurdo de tão barato pro conforto que entrega."
+              ]
+            },
+            {
+              "type": "provocation",
+              "template": "Se eu te falar o [o quê], você não acredita.",
+              "examples": [
+                "Se eu te falar o preço desse tênis, você não acredita."
+              ]
+            },
+            {
+              "type": "guarantee",
+              "template": "Gente, olha essa oferta aqui, vocês não vão achar mais barato que isso, sério.",
+              "examples": [
+                "Gente, olha essa oferta aqui, vocês não vão achar mais barato que isso, sério."
+              ]
+            },
+            {
+              "type": "sensory",
+              "template": "[Descrição sensorial] e passa muita [sensação] pro [parte do corpo].",
+              "examples": [
+                "O solado é super macio e passa muita sensação de descanso pro pé."
+              ]
+            }
+          ]
+        },
+        {
+          "section": "demonstration",
+          "duration": "4-8 segundos",
+          "description": "Demonstração técnica ou sensorial",
+          "templates": [
+            "Dá pra ver no movimento como ele absorve o impacto, o solado é macio de verdade, firme na pisada e pensado pra conforto o dia inteiro.",
+            "Sério, olha esse solado, super confortável, dá pra usar pra caminhar, treinar e correr sem medo.",
+            "E no pé ele fica perfeito, o solado é super macio, absorve o impacto e não cansa nada."
+          ]
+        },
+        {
+          "section": "validation",
+          "duration": "3-5 segundos",
+          "description": "Validação de qualidade",
+          "templates": [
+            "É aquele conforto que a gente precisa para o dia a dia, sabe?",
+            "O solado é bem macio, absorve o impacto, o cálcio é confortável e passa muita segurança no pé.",
+            "Costura reforçada e tecido resistente."
+          ]
+        },
+        {
+          "section": "urgency",
+          "duration": "2-3 segundos",
+          "description": "Urgência com ênfase em preço/estoque",
+          "templates": [
+            "Esse preço é por pouco tempo e o estoque é limitado, então aproveita agora.",
+            "Gente, sério, esse conforto nesse preço não vai durar, aproveita agora o preço baixo.",
+            "Esse é aquele tipo de tênis que some rápido, então aproveita agora."
+          ]
+        },
+        {
+          "section": "value_emphasis",
+          "duration": "1-2 segundos",
+          "description": "Ênfase em valor vs preço",
+          "templates": [
+            "porque esse tênis vale muito mais do que tá custando.",
+            "porque pelo preço vai sumir do estoque rápido.",
+            "E não perde tempo, o frete é grátis e ainda dá para parcelar."
+          ]
+        },
+        {
+          "section": "cta",
+          "duration": "1-2 segundos",
+          "description": "Call-to-action final",
+          "templates": [
+            "Clica no carrinho laranja agora e garante o seu antes que o estoque acabe.",
+            "Clica no carrinho laranja porque o estoque é limitado.",
+            "Já clica no carrinho porque esse tênis vale muito mais."
+          ]
+        }
+      ],
+      "toneOfVoice": [
+        "Especialista",
+        "Analista de valor",
+        "Provocador",
+        "Garantidor",
+        "Urgente"
+      ],
+      "keyPhrases": [
+        "Não tem lógica",
+        "Preço absurdo",
+        "Sério",
+        "Dá pra ver",
+        "Clica no carrinho laranja",
+        "Estoque limitado",
+        "Vale muito mais"
+      ],
+      "successMetrics": {
+        "hookPriceVsValue": true,
+        "focusComfort": true,
+        "demonstrationIncluded": true,
+        "urgencyMentioned": true,
+        "ctaClear": true,
+        "durationTarget": "15-23s",
+        "valueEmphasis": true
+      }
+    }
+  },
+  "hooks": {
+    "influencer": {
+      "emotion_based": [
+        "Gente, não dá pra acreditar! [quantidade] pelo preço de [comparação].",
+        "Eu tô chocada! [diferencial].",
+        "Gente, sério, [quantidade] cores diferentes num único kit.",
+        "Gente, isso aqui tá em super oferta, tipo liquidação pesada mesmo.",
+        "Gente, olha [o quê]. Quando eu abri, não esperava tanta qualidade."
+      ],
+      "quality_based": [
+        "Gente, não dá pra acreditar, esse [produto] aqui no TikTok Shop [características].",
+        "Gente, essas são as [produtos] dos [tendência] mais hypadas do momento.",
+        "Gente, olha isso. É um [produto], [diferencial]."
+      ]
+    },
+    "product": {
+      "logic_based": [
+        "Isso aqui não tem lógica nenhuma, pela [justificativa], esse [produto] devia custar muito mais.",
+        "Isso aqui tá num preço absurdo de tão barato pro [benefício] que entrega."
+      ],
+      "provocation_based": [
+        "Se eu te falar o [o quê], você não acredita.",
+        "Quando eu vi o preço, eu fiquei real em choque."
+      ],
+      "guarantee_based": [
+        "Gente, olha essa oferta aqui, vocês não vão achar mais barato que isso, sério.",
+        "Tênis de qualidade premium por esse preço, por menos de R$ [valor]."
+      ]
+    }
+  },
+  "benefits": {
+    "footwear": {
+      "primary": [
+        "Superleves",
+        "Solado macio",
+        "Material respirável",
+        "Confortável",
+        "Flexível",
+        "Antiderrapante",
+        "Cores versáteis",
+        "Ajuste firme",
+        "Absorve impacto",
+        "Uso múltiplo"
+      ],
+      "secondary": [
+        "Frete grátis",
+        "Parcelamento sem juros",
+        "Kit com múltiplos pares",
+        "Baterias incluídas"
+      ],
+      "sensory": [
+        "Macio",
+        "Confortável",
+        "Descanso pro pé",
+        "Segurança no pé",
+        "Não cansa",
+        "Firme na pisada"
+      ]
+    },
+    "accessories": {
+      "primary": [
+        "Design lindo",
+        "Detalhes perfeitos",
+        "Acabamento premium",
+        "Costura reforçada",
+        "Tecido resistente",
+        "Grandona",
+        "Bolsos funcionais"
+      ],
+      "secondary": [
+        "Frete grátis",
+        "Parcelamento sem juros"
+      ]
+    },
+    "home": {
+      "primary": [
+        "Tamanho grande",
+        "Qualidade premium",
+        "Macia",
+        "Seca bem",
+        "Não arranha",
+        "Acabamento de qualidade"
+      ],
+      "secondary": [
+        "Frete grátis",
+        "Parcelamento sem juros"
+      ]
+    },
+    "tools": {
+      "primary": [
+        "Força bruta",
+        "Especificações técnicas",
+        "Kit completo",
+        "Baterias incluídas",
+        "Capacidade de performance",
+        "Sem fio",
+        "Motor potente"
+      ],
+      "secondary": [
+        "Frete grátis",
+        "Parcelamento sem juros",
+        "Entrega rápida"
+      ]
+    }
+  },
+  "urgency_phrases": [
+    "Se eu fosse você, já aproveitava agora, porque sai muito e o estoque some rápido.",
+    "Gente, essa é daquelas ofertas que acabam rápido, então aproveita agora mesmo.",
+    "Tá vendendo muito rápido, porque tá muito abaixo do valor.",
+    "Esse preço é por pouco tempo e o estoque é limitado.",
+    "Gente, sério, esse conforto nesse preço não vai durar.",
+    "Esse é aquele tipo de [produto] que some rápido."
+  ],
+  "cta_variations": [
+    "Clica no carrinho laranja antes que acabe.",
+    "Clica no carrinho laranja agora e garante o seu.",
+    "Clica no carrinho laranja pra garantir seu kit.",
+    "Garanta no carrinho laranja.",
+    "Já clica no carrinho porque esse [produto] vale muito mais.",
+    "Clica no carrinho laranja agora e garante o seu antes que o estoque acabe."
+  ],
+  "validation_phrases": {
+    "influencer": [
+      "Você entrou no vídeo certo hoje, porque essa promoção tá realmente fora do normal.",
+      "Quando chegou na loja, eu achei que ia acabar no primeiro dia, porque o preço tá incrível.",
+      "Se você tava procurando [benefício] com preço baixo, encontrou.",
+      "Sério, olha a qualidade.",
+      "E ó, ele é confortável de verdade."
+    ],
+    "product": [
+      "É aquele conforto que a gente precisa para o dia a dia, sabe?",
+      "Quando eu vi o preço, eu fiquei real em choque.",
+      "E no pé ele fica perfeito.",
+      "Dá pra ver no movimento como ele absorve o impacto."
+    ]
+  },
+  "statistics": {
+    "influencer": {
+      "averageDuration": "20.4 segundos",
+      "benefitsPerScript": "3-4",
+      "hooksWithGente": "100%",
+      "mentionUrgency": "100%",
+      "mentionMultipleUses": "78%",
+      "mentionFreeShipping": "33%"
+    },
+    "product": {
+      "averageDuration": "17.8 segundos",
+      "benefitsPerScript": "1-2",
+      "focusOnComfort": "100%",
+      "mentionSensory": "75%",
+      "mentionStockLimited": "75%",
+      "mentionValueVsPrice": "100%"
+    }
+  }
+}

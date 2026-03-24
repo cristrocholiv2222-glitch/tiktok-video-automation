@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: tiktok-video-automation
+    env: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: NODE_ENV=production node dist/index.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: JWT_SECRET
+        value: prod-secret-key-change-this
+      - key: VITE_APP_ID
+        value: tiktok-automation
+      - key: OWNER_OPEN_ID
+        value: owner-id
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: DATABASE_URL
+        value: file:./data/dev.db
